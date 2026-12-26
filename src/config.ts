@@ -1,4 +1,4 @@
-const author = 'Felix Müller';
+const author = 'SpotlightOn';
 
 export const SITE = {
 	title: 'Spotlight On',
